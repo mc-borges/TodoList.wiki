@@ -7,7 +7,11 @@ Tá Feito é uma ferramenta de lista de tarefas desenvolvida para resolver a "ba
 A motivação da criação surgiu da identificação de dois problemas principais no mercado : o Tédio da Organização e a Falta de Conexão. Muitos concorrentes se comunicam de forma genérica e robótica (Google Tasks e Todoist). Nossa solução foi criar uma ferramenta com personalidade, humor e a nossa cara , oferecendo uma experiência simples, divertida e com foco na motivação e na conexão emocional. O objetivo é ajudar o usuário a tirar as tarefas da cabeça e a se organizar de um jeito descomplicado.
 
 ### Identidade da Marca
-<img width="1800" height="500" alt="Imagens Tá Feito" src="https://github.com/user-attachments/assets/3bd673d3-5dbc-4b9b-8fd7-91130304873c" />
+
+![IMG_0407 Copy](https://github.com/user-attachments/assets/009604e8-6190-45c3-91d6-dae619e8152c)
+
+![IMG_0407 Copy](https://github.com/user-attachments/assets/e3551a0c-ff78-4c0d-8985-d8d7bcad2aac)
+
 Para a identidade da marca, foi feita uma apresentação no canva com nosso propósito, solução e manual. 
 
 Segue o link: [Tá Feito.](https://xn--tfeito-pta.my.canva.site/)
