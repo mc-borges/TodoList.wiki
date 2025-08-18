@@ -69,20 +69,44 @@ Como usuário típico, eu gostaria de realizar o login na conta pessoal para ace
 ####  H4: Criar lembrete de tarefa
 Como usuário típico, eu gostaria de criar lembretes de tarefas para organizar minhas pendências.
 
+#### Validação
+* Validado (Aguardando)
+* Entregue ✅
+
 #### Done Criterias 
 * O lembrete deve conter título, descrição (opcional), prazo (cor) e status;
 * Deve estar associado ao usuário que o criou;
 * Deve aparecer na visualização principal;
 * Lembrete pode ser movido para lista específica de lembretes.
 
+#### Tarefas 
+* Tarefa UX/UI: Criar telas (mockup de alta fidelidade responsivo) da página de criar checklist.
+* Tarefa Front-end: Criar formulário para adicionar tarefa.
+* Tarefa Back-end: Criar rota POST /tarefas.
+* Tarefa Banco: Criar tabela tarefas com campos id, titulo, descrição, prazo, status, usuário_id.
+
+***
+
+####  H7: Criar lembrete de tarefa
+Como usuário típico, eu gostaria de criar lembretes de tarefas para organizar minhas pendências.
+
 #### Validação
 * Validado (Aguardando)
 * Entregue ✅
+
+#### Done Criterias 
+* O lembrete deve conter título, descrição (opcional), prazo (cor) e status;
+* Deve estar associado ao usuário que o criou;
+* Deve aparecer na visualização principal;
+* Lembrete pode ser movido para lista específica de lembretes.
 
 #### Tarefas 
 * Tarefa UX/UI: Criar telas (mockup de alta fidelidade responsivo) da página de criar checklist.
 * Tarefa Front-end: Criar formulário para adicionar tarefa.
 * Tarefa Back-end: Criar rota POST /tarefas.
-* Tarefa Banco: Criar tabela tarefas com campos id, titulo, descricao, prazo, status, usuario_id.
+* Tarefa Banco: Criar tabela tarefas com campos id, titulo, descrição, prazo, status, usuário_id.
 
 ***
+
+
+
