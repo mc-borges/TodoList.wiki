@@ -1,5 +1,3 @@
-# Requisitos
-
 ### Histórias
 
 #### H1: Ajustes iniciais do projeto
