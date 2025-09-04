@@ -26,10 +26,10 @@ Em nosso grupo de seis alunos, cada um assumiu papéis e responsabilidades para 
 ### Sprints
 O projeto foi organizado em um total de 4 sprints (s1, s2, s3 e s4), seguindo o cronograma estabelecido pela professora. A organização do sprint foi feita de forma que o último fosse o que tivesse menos história (a fim de se otimizar tempo) ficando assim:
  
-* Sprint 1: H1 (Kick-off do projeto)
-* Sprint 2: H2, H3, H7 (Usuário cria conta, loga e cria checklist de tarefas)
-* Sprint 3: H4, H5, H6, H10 (Usuário cria tarefas, edita e deleta as mesmas, e recebe mensagem de incentivo) 
-* Sprint 4: H8 (O usuário recebe feedback visual de prazo de tarefas em cores)
+* Sprint 1: H1 (Kick-off do projeto) - 26/07 a 04/08
+* Sprint 2: H2, H3, H7 (Usuário cria conta, loga e cria checklist de tarefas) - 06/08 a 15/08
+* Sprint 3: H4, H5, H6, H10 (Usuário cria tarefas, edita e deleta as mesmas, e recebe mensagem de incentivo) - 18/08 a 27/08
+* Sprint 4: H8 (O usuário recebe feedback visual de prazo de tarefas em cores) - 29/08 a 07/09
 
 ### Kick-off
 O kick-off do projeto ocorreu no dia 25/07, durante o workshop de requisitos em sala de aula. Na ocasião, a professora orientou cada grupo a criar o projeto no Jira e cadastrar os membros, além de alinhar as informações e dar início ao projeto.
