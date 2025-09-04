@@ -1,6 +1,6 @@
-### Histórias
+#Histórias
 
-#### H1: Ajustes iniciais do projeto
+### H1: Ajustes iniciais do projeto
 Primeira história para definir o sistema.  
 
 #### Validação
