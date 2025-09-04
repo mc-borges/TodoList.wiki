@@ -25,7 +25,7 @@ Primeira história para definir o sistema.
 Como usuário típico eu gostaria de realizar o cadastro no sistema do Tá Feito para criação de conta pessoal.
 
 #### Validação
-* Validado (Aguardando)
+* Validado ✅
 * Entregue ✅
 
 #### Done Criterias 
@@ -47,7 +47,7 @@ Como usuário típico eu gostaria de realizar o cadastro no sistema do Tá Feito
 Como usuário típico, eu gostaria de realizar o login na conta pessoal para acessar minhas tarefas com segurança.
 
 #### Validação
-* Validado (Aguardando)
+* Validado ✅
 * Entregue ✅
 
 #### Done Criterias 
@@ -68,8 +68,8 @@ Como usuário típico, eu gostaria de realizar o login na conta pessoal para ace
 Como usuário típico, eu gostaria de criar lembretes de tarefas para organizar minhas pendências.
 
 #### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
+* Validado ✅
+* Entregue ✅
 
 #### Done Criterias 
 * O lembrete deve conter título, descrição (opcional), prazo (cor) e status;
@@ -89,8 +89,8 @@ Como usuário típico, eu gostaria de criar lembretes de tarefas para organizar 
 Como usuário típico, eu gostaria de editar um lembrete criado para corrigir ou atualizar informações.
 
 #### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
+* Validado ✅
+* Entregue ✅
 
 #### Done Criterias 
 * A edição deve ser possível apenas para tarefas do usuário; 
@@ -109,8 +109,8 @@ Como usuário típico, eu gostaria de editar um lembrete criado para corrigir ou
 Como usuário típico, eu gostaria de realizar a deleção um lembrete previamente criado/editado. 
 
 #### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
+* Validado ✅
+* Entregue ✅
 
 #### Done Criterias 
 * Confirmação deve ser exibida antes da exclusão; 
@@ -128,7 +128,7 @@ Como usuário típico, eu gostaria de realizar a deleção um lembrete previamen
 Como usuário típico, eu gostaria de criar listas de lembretes com temas, tais como 'faculdade' ou 'trabalho', entre outras para organizar melhor minhas tarefas. 
 
 #### Validação
-* Validado (Aguardando)
+* Validado ✅
 * Entregue ✅
 
 #### Done Criterias 
@@ -149,8 +149,8 @@ Como usuário típico, eu gostaria de criar listas de lembretes com temas, tais 
 Como usuário típico, eu gostaria de ver os lembretes com cores conforme a proximidade do prazo para saber quais devo priorizar. 
 
 #### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
+* Validado ✅
+* Entregue ✅
 
 #### Done Criterias 
 * Vermelho: prazo até 24h; 
@@ -165,32 +165,12 @@ Como usuário típico, eu gostaria de ver os lembretes com cores conforme a prox
 
 ***
 
-####  H9:  Notificar tarefas próximas do vencimento 
-Como usuário típico, eu gostaria de receber notificações de tarefas próximas para evitar perder prazos. 
-
-#### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
-
-#### Done Criterias 
-* Notificação visual (modal) ao acessar tarefas próximas; 
-* Notificações geradas com base no prazo; 
-* (Opcional) Suporte a e-mail ou push notification. 
-
-#### Tarefas 
-* Tarefa UX/UI: Criar telas (mockup de alta fidelidade responsivo) da notificação das tarefas.
-* Tarefa Front-end: Mostrar notificação.
-* Tarefa Back-end: Rota para buscar tarefas com prazo < 24h. 
-* Tarefa Banco: Verificar prazo na tabela tarefas. 
-
-***
-
-####  H10:  Finalizar tarefa com mensagem personalizada 
+####  H9:  Finalizar tarefa com mensagem personalizada 
 Como usuário típico, eu gostaria de marcar lembrete como feito para receber uma mensagem engraçada de motivação. 
 
 #### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
+* Validado ✅
+* Entregue ✅
 
 #### Done Criterias 
 * Tarefa pode ser marcada como concluída; 
@@ -202,26 +182,3 @@ Como usuário típico, eu gostaria de marcar lembrete como feito para receber um
 * Tarefa Front-end: Botão ou checkbox “concluir”; Exibir modal/toast com mensagem.
 * Tarefa Back-end: Rota PUT /tarefas/:id/concluir. 
 * Tarefa Banco: Campo concluida na tabela tarefas. 
-
-***
-
-####  H11:  Personalizar visual do caderno de lembretes 
-Como usuário, quero mudar o estilo visual do meu caderno de lembretes para ter uma experiência personalizada e mais agradável. 
-
-#### Validação
-* Validado (Aguardando)
-* Entregue (Aguardando)
-
-#### Done Criterias 
-* Usuário pode escolher entre estilos (ex: ticketlist, diário, etc); 
-* Preferência fica salva para o usuário; 
-* Estilo se aplica a toda a interface de tarefas. 
-
-#### Tarefas 
-* Tarefa UX/UI: Criar telas (mockup de alta fidelidade responsivo) da personalização do caderno de lembretes
-* Tarefa Front-end:  Menu de seleção de estilo; Aplicar CSS conforme estilo escolhido.
-* Tarefa Back-end:  Rota PUT /usuarios/:id/tema. 
-* Tarefa Banco: Campo tema_visual na tabela usuarios. 
-
-
-
