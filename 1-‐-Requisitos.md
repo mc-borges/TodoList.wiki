@@ -21,7 +21,7 @@ Primeira história para definir o sistema.
 
 ***
 
-####  H2: Criar conta no sistema
+###  H2: Criar conta no sistema
 Como usuário típico eu gostaria de realizar o cadastro no sistema do Tá Feito para criação de conta pessoal.
 
 #### Validação
@@ -43,7 +43,7 @@ Como usuário típico eu gostaria de realizar o cadastro no sistema do Tá Feito
 
 ***
 
-####  H3: Login de usuário
+###  H3: Login de usuário
 Como usuário típico, eu gostaria de realizar o login na conta pessoal para acessar minhas tarefas com segurança.
 
 #### Validação
@@ -64,7 +64,7 @@ Como usuário típico, eu gostaria de realizar o login na conta pessoal para ace
 
 ***
 
-####  H4: Criar lembrete de tarefa
+###  H4: Criar lembrete de tarefa
 Como usuário típico, eu gostaria de criar lembretes de tarefas para organizar minhas pendências.
 
 #### Validação
@@ -85,7 +85,7 @@ Como usuário típico, eu gostaria de criar lembretes de tarefas para organizar 
 
 ***
 
-####  H5: Editar lembrete 
+###  H5: Editar lembrete 
 Como usuário típico, eu gostaria de editar um lembrete criado para corrigir ou atualizar informações.
 
 #### Validação
@@ -105,7 +105,7 @@ Como usuário típico, eu gostaria de editar um lembrete criado para corrigir ou
 
 ***
 
-####  H6: Deletar lembrete 
+###  H6: Deletar lembrete 
 Como usuário típico, eu gostaria de realizar a deleção um lembrete previamente criado/editado. 
 
 #### Validação
@@ -124,7 +124,7 @@ Como usuário típico, eu gostaria de realizar a deleção um lembrete previamen
 
 ***
 
-####  H7: Criar listas de lembretes para melhor organização 
+###  H7: Criar listas de lembretes para melhor organização 
 Como usuário típico, eu gostaria de criar listas de lembretes com temas, tais como 'faculdade' ou 'trabalho', entre outras para organizar melhor minhas tarefas. 
 
 #### Validação
@@ -145,7 +145,7 @@ Como usuário típico, eu gostaria de criar listas de lembretes com temas, tais 
 
 ***
 
-####  H8:  Colorir tarefas por urgência 
+###  H8:  Colorir tarefas por urgência 
 Como usuário típico, eu gostaria de ver os lembretes com cores conforme a proximidade do prazo para saber quais devo priorizar. 
 
 #### Validação
@@ -165,7 +165,7 @@ Como usuário típico, eu gostaria de ver os lembretes com cores conforme a prox
 
 ***
 
-####  H9:  Finalizar tarefa com mensagem personalizada 
+###  H9:  Finalizar tarefa com mensagem personalizada 
 Como usuário típico, eu gostaria de marcar lembrete como feito para receber uma mensagem engraçada de motivação. 
 
 #### Validação
