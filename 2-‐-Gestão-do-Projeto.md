@@ -1,94 +1,101 @@
- ## Metodologia utilizada no processo  
+## Metodologia utilizada no processo de desenvolvimento de software
 O projeto foi desenvolvido utilizando práticas inspiradas no Kanban, com apoio obrigatório da ferramenta Jira. O quadro do Jira foi organizado em colunas de A Fazer, Em Andamento e Concluído, permitindo que o grupo acompanhasse a evolução das tarefas de forma visual.  
 
 Além disso, incorporamos elementos do Scrum, como a divisão do trabalho em sprints e a realização de reviews ao final de cada ciclo. O backlog foi a base para priorização das histórias, enquanto as reuniões de início de sprint serviram para alinhar responsabilidades e metas.  
-<div align="center";> Figura 1 - Quadro do Sprint 4 
-<img width="857" height="323" alt="quadro sprint 4" src="https://github.com/user-attachments/assets/4a69256f-bf53-493c-a485-4471e0af76e7" />
 
-📌 Inserir print do backlog inicial no Jira (lista de histórias planejadas).  
+<div align="center";> Figura 1 - Backlog (antes do sprint 4 ser concluído)
 
----
+<img width="1200" height="250" alt="Backlog ultimo sprint" src="https://github.com/user-attachments/assets/f8972b68-0d81-4a13-8725-800ce7386dab" /> </div>
 
-## Papéis de cada integrante do grupo  
-- Eduardo Oliveira Marson – responsável pelo banco de dados, escrita das histórias e revisão da wiki.  
-- Fabrício Arantes Stecca – atuou no back-end, no banco de dados e colaborou com a documentação.  
-- Gustavo Antônio Teixeira de Matos – desenvolveu como fullstack, com foco na finalização do código.  
-- João Gabriel Santos Rodrigues – também atuou como fullstack, garantindo a finalização do código junto com Gustavo.  
-- Maria Clara Silva Borges – responsável por UX/UI, gerenciamento do Jira e pela redação da wiki.  
-- Willy Naresse Lúcio – cuidou da idealização do projeto, além de contribuir no front-end e na documentação.  
+## Papéis de cada integrante do grupo
+Em nosso grupo de seis alunos, cada um assumiu papéis e responsabilidades para o desenvolvimento do software.
 
-📌 Inserir print do Jira mostrando a distribuição de tarefas por integrante (se disponível).  
+* Eduardo Oliveira Marson – responsável pelo banco de dados, escrita das histórias e revisão da wiki.
+* Fabrício Arantes Stecca – atuou no back-end, no banco de dados e colaborou com a documentação.
+* Gustavo Antônio Teixeira de Matos – desenvolveu como fullstack, com foco na finalização do código.
+* João Gabriel Santos Rodrigues – também atuou como fullstack, garantindo a finalização do código junto com Gustavo.
+* Maria Clara Silva Borges – responsável por UX/UI, gerenciamento do Jira e pela redação da wiki.
+* Willy Naresse Lúcio – cuidou da idealização do projeto, além de contribuir no front-end e na documentação.
 
----
+<div align="center";> Figura 2 - Distribuição de tickets por integrantes
 
-## Números do projeto  
+<img width="493" height="532" alt="Distribuição de tickets" src="https://github.com/user-attachments/assets/c427204e-ff36-473b-95d4-71eeb9f20662" /> </div>
 
-### Sprints  
-- Total de sprints: 4  
-- Duração de cada sprint: aproximadamente 2 a 3 semanas  
-- Datas principais: início (kick-off) e encerramento foram definidos pela professora em cronograma prévio.  
+## Números do projeto
 
-📌 Inserir print da tabela de datas dos sprints (está no PDF da professora).  
+### Sprints
+O projeto foi organizado em um total de 4 sprints (s1, s2, s3 e s4), seguindo o cronograma estabelecido pela professora. A organização do sprint foi feita de forma que o último fosse o que tivesse menos história (a fim de se otimizar tempo) ficando assim:
+ 
+* Sprint 1: H1 (Kick-off do projeto)
+* Sprint 2: H2, H3, H7 (Usuário cria conta, loga e cria checklist de tarefas)
+* Sprint 3: H4, H5, H6, H10 (Usuário cria tarefas, edita e deleta as mesmas, e recebe mensagem de incentivo) 
+* Sprint 4: H8 (O usuário recebe feedback visual de prazo de tarefas em cores)
 
-### Kick-off  
-O kick-off ocorreu em sala de aula, onde a professora orientou cada grupo a:  
-- Definir as primeiras histórias do backlog.  
-- Distribuir os papéis e responsabilidades.  
-- Criar o repositório no GitHub.  
-- Criar a conta e configurar o quadro no Jira.  
+### Kick-off
+O kick-off do projeto ocorreu no dia 25/07, durante o workshop de requisitos em sala de aula. Na ocasião, a professora orientou cada grupo a criar o projeto no Jira e cadastrar os membros, além de alinhar as informações e dar início ao projeto.
+As histórias criadas podem ser conferidas na aba "Requisitos" desta wiki. 
 
-### Cerimônias  
-As cerimônias foram adaptadas à realidade do grupo:  
-- Planejamento: realizado no início de cada sprint, com divisão de tarefas entre os membros.  
-- Review: feito ao final de cada sprint, apresentando as entregas para a professora.  
-- Retrospectiva: ocorreu de forma informal, nas conversas de organização, quando ajustávamos a forma de trabalho.  
-- Daily meetings: não foram realizadas oficialmente, mas havia comunicação diária pelo WhatsApp para alinhamentos rápidos.  
+### Cerimônias
+As cerimônias do Scrum foram adaptadas à nossa dinâmica de grupo.
 
-### Gráfico burndown  
-📌 Inserir print do relatório Burndown Chart no Jira (em Relatórios > Burndown).  
-👉 Caso não seja possível, pode colocar um print de progresso das sprints mostrando tarefas concluídas e pendentes.  
+* Planejamento: Realizado no início de cada sprint, com a divisão de tarefas entre os membros, via Jira.
+* Review: Ocorreu ao final de cada sprint para apresentar as entregas à professora, que validou as histórias via Teams. 
+* Daily meetings: Não foram realizadas formalmente, mas mantivemos uma comunicação diária pelo WhatsApp para alinhamentos rápidos.
 
----
+### Gráfico de desempenho
+O acompanhamento do progresso de cada sprint foi feito visualmente no quadro do Jira, que foi mantido devidamente atualizado. Uma forma de ilustrar isso é com um gráfico de progresso, que mostra as tarefas concluídas e as pendentes. No Jira, essa visualização pode ser encontrada na área de relatórios, que geralmente está dentro do menu "More" ou "Reports".
 
-## Transbordo de tarefas  
-Não houve transbordo de tarefas entre sprints: todas as histórias puxadas foram concluídas dentro do prazo.  
+<div align="center";> Figura 3 - Quadro de sprints (Sprint 4) 
 
-Entretanto, duas histórias inicialmente planejadas foram retiradas do escopo final, pois não haveria tempo hábil para implementá-las. Ainda assim, o grupo cumpriu o requisito mínimo de 8 histórias entregues, todas com pelo menos 3 tarefas.  
+<img width="857" height="323" alt="Captura de Tela 2025-09-04 às 19 22 29" src="https://github.com/user-attachments/assets/4a19b299-4d88-406e-ba89-42e7391f48af" /> </div>
 
-📌 Inserir print do backlog final no Jira (com destaque para histórias concluídas e as que ficaram de fora).  
+## Transbordo de tarefas
+Não houve transbordo de tarefas entre sprints, pois todas as histórias puxadas foram concluídas dentro do prazo. Entretanto, duas histórias que estavam no backlog inicial foram retiradas do escopo final, pois percebemos que não haveria tempo hábil para implementá-las com a qualidade necessária. Mesmo assim, o grupo cumpriu o requisito mínimo de 8 histórias no backlog, entregando um total de 9 (contando com a H1). 
 
----
+<div align="center";> Figura 4 - Progresso das tarefas por sprint (antes do sprint 4 ser concluído)
+<img width="900" height="490" alt="Lista de histórias" src="https://github.com/user-attachments/assets/d60f39f4-72d0-4963-8aeb-631550bb093e" /> </div>
 
-## Backlog inicial vs Backlog final  
-- Backlog inicial: incluía todas as histórias levantadas pela equipe, totalizando 13 histórias.  
-- Backlog final: foram entregues 11 histórias, e 2 ficaram de fora devido à limitação de tempo.  
+<div align="center";> Figura 5 - Burndown de sprint (sprint 4)
 
-### Discussão  
-O grupo conseguiu concluir todas as histórias selecionadas para cada sprint sem atrasos. A exclusão das duas histórias finais foi uma decisão estratégica, para garantir qualidade e estabilidade nas entregas realizadas.  
+<img width="442" height="291" alt="Burndown de sprint (sprint 4)" src="https://github.com/user-attachments/assets/d3c4184b-eec8-4f16-b799-1cef3e684ca3" /> </div>
 
-📌 Inserir print do backlog no Jira (com todas as histórias listadas).  
-📌 Inserir tabela comparativa (planejado x entregue).  
+## Backlog inicial vs Backlog final
+* Backlog inicial: Incluía todas as histórias levantadas pela equipe, totalizando 11 histórias.
+* Backlog final: Foram entregues 9 histórias, e 2 ficaram de fora devido à limitação de tempo.
 
-Exemplo de tabela:  
+### Discussão
+O grupo conseguiu concluir todas as histórias selecionadas para cada sprint sem atrasos. A decisão de excluir duas histórias do escopo foi estratégica, para garantir que as entregas tivessem qualidade e estabilidade.
 
-| História | Planejada no início | Entregue no final |  
-|----------|----------------------|-------------------|  
-| H1       | ✅                   | ✅                 |  
-| H2       | ✅                   | ✅                 |  
-| H3       | ✅                   | ✅                 |  
-| ...      | ✅                   | ✅                 |  
-| H12      | ✅                   | ❌ (ficou de fora) |  
-| H13      | ✅                   | ❌ (ficou de fora) |  
+<div align="center";> Tabela 1 - Histórias planejadas vs entregue
 
----
+| História | Planejada no início | Entregue no final |
+|----------|-------------------|-----------------|
+| H1       | ✅                | ✅              |
+| H2       | ✅                | ✅              |
+| H3       | ✅                | ✅              |
+| H4       | ✅                | ✅              |
+| H5       | ✅                | ✅              |
+| H6       | ✅                | ✅              |
+| H7       | ✅                | ✅              |
+| H8       | ✅                | ✅              |
+| H9       | ✅                | ❌              |
+| H10      | ✅                | ✅              |
+| H11      | ✅                | ❌              |
+</div>
 
-## Ferramentas utilizadas  
-Para o desenvolvimento do sistema, diferentes ferramentas foram empregadas para cobrir as etapas de planejamento, execução e comunicação:  
+## Ferramentas utilizadas
+Para o desenvolvimento do software, empregamos diferentes ferramentas para cobrir as etapas de planejamento, execução e comunicação.
 
-- Jira: gerenciamento do backlog, organização em sprints e acompanhamento das tarefas via quadro Kanban.  
-- GitHub: versionamento do código e hospedagem da wiki com toda a documentação do projeto.  
-- Figma: criação de mockups de alta fidelidade, protótipos navegáveis e definição da identidade visual.  
-- WhatsApp: comunicação rápida entre os integrantes.  
-- Microsoft Teams: reuniões com a professora e alinhamento das entregas.  
+* Jira: Para o gerenciamento do backlog e a organização em sprints.
+* GitHub: Para o versionamento do código e a documentação na Wiki.
+* Figma: Para a criação de protótipos e a identidade visual do projeto.
+* WhatsApp: Para a comunicação rápida entre os integrantes.
+* Microsoft Teams: Para as reuniões com a professora e alinhamento das entregas.
 
-📌 Inserir print de cada ferramenta em uso (ex.: Jira com quadro, Figma com protótipo, GitHub com commits).  
+<div align="center";> Figura 6 - (a) Telas do Figma com o protótipo e (b) Tela do github com código commitado
+<img width="1618" height="850" alt="figma" src="https://github.com/user-attachments/assets/31ae26f0-82a4-4d71-bfab-b61377855687" />(a) </div>
+
+
+<div align="center";> <img width="1000" height="290" alt="github" src="https://github.com/user-attachments/assets/f1e654ad-d4c4-43b5-b271-d9cd54199a7e" /> 
+
+(b) </div>
