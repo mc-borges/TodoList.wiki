@@ -1,4 +1,4 @@
-## Metodologia utilizada no processo de desenvolvimento de software
+## Metodologia utilizada 
 <div align="justify">
 O projeto foi desenvolvido com base no framework Scrum, já que as entregas foram organizadas em sprints, com backlog inicial, planejamento e reviews ao final de cada ciclo. Para apoiar a execução, utilizamos o Jira, que permitiu organizar as histórias de usuário em backlog, dividir tarefas e acompanhar a evolução do time por meio do Scrum Board e dos relatórios automáticos da ferramenta.
 </div>
