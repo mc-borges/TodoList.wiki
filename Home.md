@@ -30,4 +30,4 @@ Segue o link dos protótipos navegáveis do Figma:
 * [Protótipo Tá Feito (mobile)](https://www.figma.com/proto/D5wxcBgC1O7DiBkTSCSOSC/T%C3%A1-Feito?node-id=39-419&t=Ju1BlxJmNFmZFn1N-8&starting-point-node-id=39%3A419&scaling=contain&content-scaling=fixed&hide-ui=1)
 
 ### Mockups alta fidelidade Figma
-Também será de livre acesso o link para o mockup do Figma: [Em breve](url)
+Também será de livre acesso o link para o mockup do Figma: [Mockup Figma](https://www.figma.com/design/D5wxcBgC1O7DiBkTSCSOSC/T%C3%A1-Feito?node-id=2-16&t=xYULbrWad8gGLYth-1)
