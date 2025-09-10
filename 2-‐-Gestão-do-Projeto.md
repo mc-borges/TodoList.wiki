@@ -96,7 +96,7 @@ Figura 6 - Relatório de Burnup de Sprint (Sprint 1 - Pelos story points tardios
 <div align="center"> 
 Figura 7 - Diagrama de fluxo cumulativo
 <div>&nbsp;</div>
-<img width="3152" height="500" alt="image" src="https://github.com/user-attachments/assets/b5728fe8-d782-4787-8595-63a8156b4611" />
+<img width="3152" height="300" alt="image" src="https://github.com/user-attachments/assets/b5728fe8-d782-4787-8595-63a8156b4611" />
 </div>
 
 ---
@@ -107,7 +107,7 @@ Não houve transbordo de tarefas entre sprints. Todas as histórias selecionadas
 </div>
 
 <div align="center"> 
-Figura 5 - Progresso das tarefas por sprint (antes do sprint 4 ser concluído)  
+Figura 8 - Progresso das tarefas por sprint (antes do sprint 4 ser concluído)  
 <div>&nbsp;</div>
 <img width="900" height="490" alt="Lista de histórias" src="https://github.com/user-attachments/assets/d60f39f4-72d0-4963-8aeb-631550bb093e" /> 
 </div>
@@ -154,7 +154,7 @@ As seguintes ferramentas apoiaram o desenvolvimento:
 * **Microsoft Teams:** reuniões com a professora e validações.  
 
 <div align="center"> 
-Figura 6 - (a) Telas do Figma com protótipo e (b) GitHub com código commitado  
+Figura 9 - (a) Telas do Figma com protótipo e (b) GitHub com código commitado  
 <div>&nbsp;</div>
 <img width="1618" height="850" alt="Figma" src="https://github.com/user-attachments/assets/31ae26f0-82a4-4d71-bfab-b61377855687" /> (a)  
 </div>
