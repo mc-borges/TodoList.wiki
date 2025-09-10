@@ -1,2 +1,3 @@
-Lições aprendidas com o trabalho em termos de práticas de engenharia de software
-● Dificuldades encontradas
+O trabalho desenvolvido permitiu que o grupo vivenciasse um projeto aplicando a metodologia Scrum. Sendo assim, foi importante para experimentação dos eventos desta metodologia, tal como as Sprints, reuniões de Planning, sempre se atentando aos prazos, assim como maior contato com os artefatos da metodologia, como o backlog, por exemplo através da ferramenta Jira. 
+
+Além disso, durante a realização do mesmo, analisou-se o sistema criado de modo a aplicar conceitos vistos em sala, expondo por exemplo, diagramas de classe, de pacote e discussão sobre a arquitetura do sistema. Quanto às dificuldades, as mesmas foram encontradas em comunicação com todos os integrantes do grupo, de forma a maximizar as entregas, assim como necessidade de busca de conhecimentos externos para melhor implementação do software.  
