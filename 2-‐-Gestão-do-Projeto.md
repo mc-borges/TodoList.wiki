@@ -70,13 +70,34 @@ Figura 3 - Quadro de sprints (Sprint 4)
 </div>
 
 <div align="center"> 
-Figura 4 - Burndown de sprint (Sprint 4)  
+Figura 4 - Burndown de sprint (Enquanto Sprint 4 estava ativo)  
 <div>&nbsp;</div>
 <img width="442" height="291" alt="Burndown de sprint (Sprint 4)" src="https://github.com/user-attachments/assets/d3c4184b-eec8-4f16-b799-1cef3e684ca3" />  
 </div>
 
-Burnup geral do prijeto (imagem)
-relatorio de velocidade (imagem)
+<div align="center"> 
+Figura 5 - Burndown de sprint (Sprint 1 - já finalizado (este teve os story points atualizados antes de se iniciar o sprint))  
+<div>&nbsp;</div>
+<img width="3137" height="300" alt="image" src="https://github.com/user-attachments/assets/f2342420-5761-4a13-bb4c-4727848ee085" />
+</div>
+
+<div align="center"> 
+Figura 6 - Burndown de sprint (Sprint 2 - já finalizado (este teve os story points atualizados depois de se iniciar o sprint, assim como Sprint 3 e 4))  
+<div>&nbsp;</div>
+<img width="3137" height="300" alt="image" src="https://github.com/user-attachments/assets/030cea4b-941a-4988-9249-463eda29a245" />
+</div>
+
+<div align="center"> 
+Figura 6 - Relatório de Burnup de Sprint (Sprint 1 - Pelos story points tardios, não foi possível adicionar dos sprints 2,3 e 4)  
+<div>&nbsp;</div>
+<img width="3152" height="300" alt="image" src="https://github.com/user-attachments/assets/b935d454-ef74-4763-bdc4-dd78cee58fb8" />
+</div>
+
+<div align="center"> 
+Figura 7 - Diagrama de fluxo cumulativo
+<div>&nbsp;</div>
+<img width="3152" height="500" alt="image" src="https://github.com/user-attachments/assets/b5728fe8-d782-4787-8595-63a8156b4611" />
+</div>
 
 ---
 
@@ -108,17 +129,17 @@ Tabela 1 - Histórias planejadas vs entregues
 
 | História | Planejada no início | Entregue no final |
 |----------|---------------------|-------------------|
-| H1       | ✅                  | ✅                 |
-| H2       | ✅                  | ✅                 |
-| H3       | ✅                  | ✅                 |
-| H4       | ✅                  | ✅                 |
-| H5       | ✅                  | ✅                 |
-| H6       | ✅                  | ✅                 |
-| H7       | ✅                  | ✅                 |
-| H8       | ✅                  | ✅                 |
-| H9       | ✅                  | ❌                 |
-| H10      | ✅                  | ✅                 |
-| H11      | ✅                  | ❌                 |
+| H1       | X                   | X                 |
+| H2       | X                   | X                 |
+| H3       | X                   | X                 |
+| H4       | X                   | X                 |
+| H5       | X                   | X                 |
+| H6       | X                   | X                 |
+| H7       | X                   | X                 |
+| H8       | X                   | X                 |
+| H9       | X                   | -                 |
+| H10      | X                   | X                 |
+| H11      | X                   | -                 |
 </div>
 
 ---
